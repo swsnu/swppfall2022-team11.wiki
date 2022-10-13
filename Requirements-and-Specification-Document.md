@@ -82,5 +82,5 @@ Exception: The user did not choose fonts or background
 Acceptance Test:
 If the user chooses fonts and background. “letter printed” will show up and a pdf file of the decorated letter will be downloaded
 
-#User Interface Requirements
+# User Interface Requirements
 ![유저인터페이스 001](https://user-images.githubusercontent.com/86117225/195555064-d10c1bdb-b747-4a5c-8f3c-77b06d4fa8b4.jpeg)
