@@ -19,7 +19,7 @@ Love is important in our lives but also difficult and time-consuming. Our servic
 3. Apps for Couples - There are some programs for couples ex.Between. These programs support chatting, memo, and photo management for the couple. Our service is for someone in love but it helps with something that can not be shared with their other half.
 
 # User Story
-Feature: Create a Love letter
+### Feature: Create a Love letter
 Actors: lover user
 Precondition: user must be registered and logged in and clicked create letter button on the profile page
 Trigger: Click create letter button
@@ -32,7 +32,7 @@ Acceptance Test:
  Create Button turns to heart and when the user clicks the button.
 Then the user should see “Love letter is on the way” and loading bars.
 
-Feature: Register
+### Feature: Register
 Actors: lover users who want to use the service
 Precondition: None
 Trigger: Click the Register button
@@ -46,7 +46,7 @@ Acceptance Test:
 3. If Exceptions occur, the user would see “Register Failed, & Reasons of failure”
 
 
-Feature: Login
+### Feature: Login
 Actors: Lover user who wants to use the service
 Precondition: user must be registered 
 Trigger: Click the login button on the main page
@@ -60,7 +60,7 @@ Acceptance Test:
  Given the user has filled correct ID/PW of a registered user, the User will be routed to the Main profile page 
  If an Exception occurs the user will so “Login failed & @reason of failure”
 
-Feature: gift recommendation
+### Feature: gift recommendation
 Actors: users who have to find a gift for their lovers.
 Precondition: user must be registered and logged in 
 Trigger:  due date until the anniversary is less than 15 days according to info the user has written during the registration process. Or use has just written letter with occasion field filled.
@@ -71,7 +71,7 @@ Acceptance Test:
 If triggered by the due date, rule-based gift recommendations and links to buy them will show up in the bottom half of the main profile page“ with the message “ 기념일이 얼마 남지 않았습니다.
 If triggered by creating a letter with a certain occasion., rule-based gift recommendations and links to buy them will show up in the bottom half of the main profile page“ with the message “ “ 편지와 함께 선물도 전달하면 감동이 두배”
 
-Feature: Decorate Letter (편지지로 프린트)
+### Feature: Decorate Letter (편지지로 프린트)
 Actors: user who has created a letter and wants to print it
 Precondition: user must be registered and logged in and created a love letter before
 Trigger: click the “편지지로 프린트” button
