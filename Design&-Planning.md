@@ -1,1 +1,3 @@
-[Designing&Planning (1) (1).docx](https://github.com/swsnu/swppfall2022-team11/files/9919198/Designing.Planning.1.1.docx)
+
+![image](https://user-images.githubusercontent.com/49906112/199460800-570ffeb4-db46-496b-a29a-a6a767638d84.png)
+
