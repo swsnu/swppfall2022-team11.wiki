@@ -78,7 +78,7 @@ Rev. 1.1 2022-11-06 - minor fix
 
 -main page of our view
 -show d-dates til couple’s holiday.
-onCreateClick(): route to create Letter/////
+onCreateClick(): route to create Letter
 
 1.2 calender
 
