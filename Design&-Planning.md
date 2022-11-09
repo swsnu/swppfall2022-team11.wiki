@@ -1,5 +1,5 @@
 # Design&Planning
-Rev. 1.1 2022-11-06 - minor fix
+Rev. 1.2 2022-11-06 - fix sprint plan
 
 
 
@@ -156,3 +156,56 @@ Using our AI server (Bentoml)
  - prompt (string): The prompt for generation
  - max_tokens (int): Maximum number of tokens to generate
  - Other hyperparameters will be exposed after experimentation
+
+Implementation Plan
+
+Page | Feature| Difficulties | Time(days) | sprint | Assignees
+---- | ---- | ---- | ---- | ---- | ---- 
+. | Project dev env ci/cd setup | 4 | 1 | 2 | 김민준
+. | Cloud deployment,Domain Registeration | 5 | 2 | 5 | 김민준
+CalendarPage | See D-Day of anniversary and calender | 2 | 1 |3 | 허남현
+CalendarPage | Give detail explanation of anniversary | 1 | 0.5 | 4 | 허남현
+createLetter | Generate letter by A.I. | 3 | 3 | 3 | 김민준
+createLetter | Fine-tuning AI model | 4 | 3 | 4 | 김민준
+decorateLetter | Decorate the letter | 3 | 2 | 3 | 조주환
+decorateLetter | Save letter as pdf and see the preview | 3 | 1.5 | 4 | 조주환
+giftRecommendation | See the recommend gift list | 3 | 3 | 4 | 허남현
+giftRecommendation | Go to the link to buy the gift | 2 | 3| 4 | 허남현
+
+Sprint Plan for Each team mates.
+
+. | 민준 | 남현 | 주환
+---- | ---- | ---- | ----
+Sprint2 | Frontend, Backend, Docker, CI/CD Setup | requirement and spec revise, progress report | Design&Planning
+Sprint3 | Letter feature | Calender and D-day | DecorateLetter FE
+Sprint4 | AI Model Training | Gift recommendation | Required data crawling
+Sprint5 | Cloud Deployment, Domain Registration | Modify design and add feature got the feedback | DecorateLetter Testing
+
+
+# Testing Plan
+
+## Unit Test
+
+In each sprint, we would test implemented modules by following frameworks. We force every commit to pass the unit test and accomplish over 80% coverage
+
+- Django: Python unit test
+
+- React: Jest, Enzyme
+
+Functional Test
+
+Since we have only few APIS. All APIs should be tested completely. Functional Test will be performed at Sprint 4.
+
+- Django: Python unit test
+
+- React: Jest, Enzyme
+
+Acceptance & Integration Testing
+
+Acceptance and Integration testing will be performed at Sprint 5.
+
+- Integrity Test: Travis Cl, Sentry.io ,UptimeRobot
+
+- QA Test: manually by team members
+
+- User Acceptance Test: with auto
