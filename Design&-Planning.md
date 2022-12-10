@@ -141,6 +141,9 @@ gift API
  - price(int): price range of the gift. 0 for the below 10,000 won, 1 for the 10,000~30,000 won …
  - gender(int): gender of whom present for. 0 for man and 1 for woman
 
+- POST /gift/shop_keywords
+ - age_gender(str) : age and gender for shop_keywords
+ - category(str) : category for shop_keywords
 
 3. AI server
 
